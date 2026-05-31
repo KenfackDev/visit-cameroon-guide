@@ -1,0 +1,45 @@
+
+@import "tailwindcss";
+
+
+@theme{  /* Registering VisCamGuide Brand Tokens Natively */
+  --color-brand-green: #007A5E;
+  --color-brand-yellow: #FCD116;
+  --color-brand-charcoal: #1A2421;
+  --color-brand-sage-light: #F4F7F5;
+  
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui;
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Selection Highlight */
+::selection {
+  background-color: var(--color-brand-yellow);
+  color: var(--color-brand-charcoal);
+}
+
+/* Modern Scrollbar Setup */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-sage-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-green);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00614A;
+}
