@@ -11,9 +11,6 @@
   --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui;
 }
 
-:root {
-  scroll-behavior: smooth;
-}
 
 body {
   background-color: #ffffff;
